@@ -1,0 +1,15 @@
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\obj\Debug\net9.0\ShopWorking.Application.csproj.AssemblyReference.cache
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\obj\Debug\net9.0\ShopWorking.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\obj\Debug\net9.0\ShopWorking.Application.AssemblyInfoInputs.cache
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\obj\Debug\net9.0\ShopWorking.Application.AssemblyInfo.cs
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\obj\Debug\net9.0\ShopWorking.Application.csproj.CoreCompileInputs.cache
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\bin\Debug\net9.0\ShopWorking.Application.deps.json
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\bin\Debug\net9.0\ShopWorking.Application.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\bin\Debug\net9.0\ShopWorking.Application.pdb
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\bin\Debug\net9.0\ShopWorking.Domain.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\bin\Debug\net9.0\ShopWorking.Domain.pdb
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\obj\Debug\net9.0\ShopWork.C51ABC96.Up2Date
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\obj\Debug\net9.0\ShopWorking.Application.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\obj\Debug\net9.0\refint\ShopWorking.Application.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\obj\Debug\net9.0\ShopWorking.Application.pdb
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Application\obj\Debug\net9.0\ref\ShopWorking.Application.dll

@@ -1,0 +1,6 @@
+@ShopWorking.Api_HostAddress = http://localhost:5296
+
+GET {{ShopWorking.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

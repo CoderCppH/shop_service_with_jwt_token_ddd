@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\IT\\Projects\\C#\\ShopWorking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3642D2B0-B95B-E727-0C35-6C21ACA31457}|ShopWorking.Api\\ShopWorking.Api.csproj|d:\\it\\projects\\c#\\shopworking\\shopworking.api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3642D2B0-B95B-E727-0C35-6C21ACA31457}|ShopWorking.Api\\ShopWorking.Api.csproj|solutionrelative:shopworking.api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3642D2B0-B95B-E727-0C35-6C21ACA31457}|ShopWorking.Api\\ShopWorking.Api.csproj|d:\\it\\projects\\c#\\shopworking\\shopworking.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3642D2B0-B95B-E727-0C35-6C21ACA31457}|ShopWorking.Api\\ShopWorking.Api.csproj|solutionrelative:shopworking.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEE1A80-70F1-4444-A872-FB9478F712FD}|ShopWorking.Persistence\\ShopWorking.Infrastructure.csproj|d:\\it\\projects\\c#\\shopworking\\shopworking.persistence\\repositories\\personrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEE1A80-70F1-4444-A872-FB9478F712FD}|ShopWorking.Persistence\\ShopWorking.Infrastructure.csproj|solutionrelative:shopworking.persistence\\repositories\\personrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEE1A80-70F1-4444-A872-FB9478F712FD}|ShopWorking.Persistence\\ShopWorking.Infrastructure.csproj|d:\\it\\projects\\c#\\shopworking\\shopworking.persistence\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEE1A80-70F1-4444-A872-FB9478F712FD}|ShopWorking.Persistence\\ShopWorking.Infrastructure.csproj|solutionrelative:shopworking.persistence\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEE1A80-70F1-4444-A872-FB9478F712FD}|ShopWorking.Persistence\\ShopWorking.Infrastructure.csproj|d:\\it\\projects\\c#\\shopworking\\shopworking.persistence\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEE1A80-70F1-4444-A872-FB9478F712FD}|ShopWorking.Persistence\\ShopWorking.Infrastructure.csproj|solutionrelative:shopworking.persistence\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3642D2B0-B95B-E727-0C35-6C21ACA31457}|ShopWorking.Api\\ShopWorking.Api.csproj|d:\\it\\projects\\c#\\shopworking\\shopworking.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3642D2B0-B95B-E727-0C35-6C21ACA31457}|ShopWorking.Api\\ShopWorking.Api.csproj|solutionrelative:shopworking.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3642D2B0-B95B-E727-0C35-6C21ACA31457}|ShopWorking.Api\\ShopWorking.Api.csproj|d:\\it\\projects\\c#\\shopworking\\shopworking.api\\controllers\\personscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3642D2B0-B95B-E727-0C35-6C21ACA31457}|ShopWorking.Api\\ShopWorking.Api.csproj|solutionrelative:shopworking.api\\controllers\\personscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Api\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "ShopWorking.Api\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Api\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "ShopWorking.Api\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T12:48:47.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Persistence\\Services\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "ShopWorking.Persistence\\Services\\PasswordHasher.cs",
+              "ToolTip": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Persistence\\Services\\PasswordHasher.cs",
+              "RelativeToolTip": "ShopWorking.Persistence\\Services\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T12:40:07.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Persistence\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "ShopWorking.Persistence\\Services\\AuthService.cs",
+              "ToolTip": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Persistence\\Services\\AuthService.cs",
+              "RelativeToolTip": "ShopWorking.Persistence\\Services\\AuthService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T12:38:53.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ShopWorking.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ShopWorking.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T12:31:16.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonRepository.cs",
+              "DocumentMoniker": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Persistence\\Repositories\\PersonRepository.cs",
+              "RelativeDocumentMoniker": "ShopWorking.Persistence\\Repositories\\PersonRepository.cs",
+              "ToolTip": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Persistence\\Repositories\\PersonRepository.cs",
+              "RelativeToolTip": "ShopWorking.Persistence\\Repositories\\PersonRepository.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAA9wFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T12:15:59.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Api\\Program.cs",
+              "RelativeDocumentMoniker": "ShopWorking.Api\\Program.cs",
+              "ToolTip": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Api\\Program.cs",
+              "RelativeToolTip": "ShopWorking.Api\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T12:06:34.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PersonsController.cs",
+              "DocumentMoniker": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Api\\Controllers\\PersonsController.cs",
+              "RelativeDocumentMoniker": "ShopWorking.Api\\Controllers\\PersonsController.cs",
+              "ToolTip": "D:\\IT\\Projects\\C#\\ShopWorking\\ShopWorking.Api\\Controllers\\PersonsController.cs",
+              "RelativeToolTip": "ShopWorking.Api\\Controllers\\PersonsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T12:06:29.792Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

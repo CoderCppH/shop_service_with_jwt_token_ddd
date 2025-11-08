@@ -1,0 +1,12 @@
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\bin\Debug\net9.0\ShopWorking.Domain.deps.json
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\bin\Debug\net9.0\ShopWorking.Domain.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\bin\Debug\net9.0\ShopWorking.Domain.pdb
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.Domain.csproj.AssemblyReference.cache
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.Domain.AssemblyInfoInputs.cache
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.Domain.AssemblyInfo.cs
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.Domain.csproj.CoreCompileInputs.cache
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.Domain.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\refint\ShopWorking.Domain.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.Domain.pdb
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ref\ShopWorking.Domain.dll

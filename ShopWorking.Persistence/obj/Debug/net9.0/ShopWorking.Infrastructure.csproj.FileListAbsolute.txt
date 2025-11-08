@@ -1,0 +1,17 @@
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\obj\Debug\net9.0\ShopWorking.Infrastructure.csproj.AssemblyReference.cache
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\obj\Debug\net9.0\ShopWorking.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\obj\Debug\net9.0\ShopWorking.Infrastructure.AssemblyInfoInputs.cache
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\obj\Debug\net9.0\ShopWorking.Infrastructure.AssemblyInfo.cs
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\obj\Debug\net9.0\ShopWorking.Infrastructure.csproj.CoreCompileInputs.cache
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\bin\Debug\net9.0\ShopWorking.Infrastructure.deps.json
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\bin\Debug\net9.0\ShopWorking.Infrastructure.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\bin\Debug\net9.0\ShopWorking.Infrastructure.pdb
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\bin\Debug\net9.0\ShopWorking.Application.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\bin\Debug\net9.0\ShopWorking.Domain.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\bin\Debug\net9.0\ShopWorking.Application.pdb
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\bin\Debug\net9.0\ShopWorking.Domain.pdb
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\obj\Debug\net9.0\ShopWork.FF2B53D7.Up2Date
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\obj\Debug\net9.0\ShopWorking.Infrastructure.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\obj\Debug\net9.0\refint\ShopWorking.Infrastructure.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\obj\Debug\net9.0\ShopWorking.Infrastructure.pdb
+D:\IT\Projects\C#\ShopWorking\ShopWorking.Persistence\obj\Debug\net9.0\ref\ShopWorking.Infrastructure.dll

@@ -1,0 +1,12 @@
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\bin\Debug\net9.0\ShopWorking.DataAccess.Postgres.deps.json
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\bin\Debug\net9.0\ShopWorking.DataAccess.Postgres.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\bin\Debug\net9.0\ShopWorking.DataAccess.Postgres.pdb
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.DataAccess.Postgres.csproj.AssemblyReference.cache
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.DataAccess.Postgres.GeneratedMSBuildEditorConfig.editorconfig
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.DataAccess.Postgres.AssemblyInfoInputs.cache
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.DataAccess.Postgres.AssemblyInfo.cs
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.DataAccess.Postgres.csproj.CoreCompileInputs.cache
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.DataAccess.Postgres.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\refint\ShopWorking.DataAccess.Postgres.dll
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ShopWorking.DataAccess.Postgres.pdb
+D:\IT\Projects\C#\ShopWorking\ShopWorking.DataAccess.Postgres\obj\Debug\net9.0\ref\ShopWorking.DataAccess.Postgres.dll
